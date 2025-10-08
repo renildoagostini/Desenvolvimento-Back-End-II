@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "nome": "Alice almeida",
+        "email": "alice@teste.com.br",
+        "ano_nascimento": 2010
+    },
+
+    {
+        "id": 2,
+        "nome": "Carlos alberto",
+        "email": "carlos@teste.com.br",
+        "ano_nascimento": 2007
+    },
+
+    {
+        "id": 1,
+        "nome": "maria silva",
+        "email": "maria@teste.com.br",
+        "ano_nascimento": 2005
+    }
+]
