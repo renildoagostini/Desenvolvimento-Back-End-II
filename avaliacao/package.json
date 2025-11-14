@@ -1,0 +1,17 @@
+{
+  "name": "avaliacao",
+  "version": "1.0.0",
+  "description": "avaliacao",
+  "main": "index.js",
+  "scripts": {
+    "start": "ts-node src/index.ts",
+    
+  },
+  "author": "Renildo Ribeiro Agostini",
+  "license": "ISC",
+  "dependencies": {
+    "@types/node": "^24.10.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
