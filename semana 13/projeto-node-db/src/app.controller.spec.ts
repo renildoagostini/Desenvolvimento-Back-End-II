@@ -15,8 +15,8 @@ describe('AppController', () => {
   });
 
   describe('root', () => {
-    it('should return "Meu nome é Renildo Ribeiro Agostini"', () => {
-      expect(appController.getHello()).toBe('Meu nome é Renildo Ribeiro Agostini');
+    it('should return "Hello World!"', () => {
+      expect(appController.getHello()).toBe('Hello World!');
     });
   });
 });
